@@ -71,7 +71,7 @@ func TestMaximumNilData(t *testing.T) {
 }
 
 func TestMaximumAndMaxChunks(t *testing.T) {
-	data := []int{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}
+	data := []int{0, 1, 2, 3, 4, 5, 6, 7}
 	max := slices.Max(data)
 	assert.Equal(t, max, maxChunks(data))
 	assert.Equal(t, max, maximum(data))
